@@ -131,8 +131,8 @@
   <circle cx="28" cy="28" r="4" fill="#F2B968" class="live-dot"/>
   <text x="40" y="32" fill="#F2B968" font-size="10.5" class="font-mono" letter-spacing="1.5">LEADERSHIP &amp; SYSTEMS</text>
 
-  <rect x="294" y="17" width="102" height="22" rx="6" fill="#101018" stroke="#1E1E2E" stroke-width="1"/>
-  <text x="345" y="32" fill="#F2B968" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">8 Engineers Led</text>
+  <rect x="274" y="17" width="122" height="22" rx="6" fill="#101018" stroke="#1E1E2E" stroke-width="1"/>
+  <text x="335.0" y="32" fill="#F2B968" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">8 Engineers Led</text>
 
   <!-- Title -->
   <g class="fade-1">
@@ -142,15 +142,15 @@
   <!-- Description with explicit tspan lines -->
   <g class="fade-2">
     <text x="24" y="104" fill="#8E8EA3" font-size="11.5" class="font-body">
-      <tspan x="24" dy="0">Technical Lead owning live event registration</tspan>
-      <tspan x="24" dy="17">&amp; real-time bidding auction portals.</tspan>
-      <tspan x="24" dy="17">170+ mentored across DSA and algorithms.</tspan>
+      <tspan x="24" dy="0">Technical Lead owning event portal &amp; live</tspan>
+      <tspan x="24" dy="17">auction engine (600+ students, 250+ teams).</tspan>
+      <tspan x="24" dy="17">172 bootcamp registrations via CPC.</tspan>
     </text>
   </g>
 
   <!-- Stack Footer -->
   <g class="fade-3">
     <rect x="20" y="170" width="380" height="24" rx="4" fill="#07070D" opacity="0.6"/>
-    <text x="28" y="186" fill="#8E8EA3" font-size="10" class="font-mono">STACK: <tspan fill="#F2B968">Node.js · PostgreSQL · Prisma · System Design</tspan></text>
+    <text x="28" y="186" fill="#8E8EA3" font-size="10" class="font-mono">STACK: <tspan fill="#F2B968">Node.js · PostgreSQL · Prisma · WebSockets</tspan></text>
   </g>
 </svg>

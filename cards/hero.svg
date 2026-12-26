@@ -151,12 +151,12 @@
   <!-- Subtitle & Bio -->
   <g class="fade-2">
     <text x="36" y="122" fill="#8B7CFF" font-size="15" class="font-mono" font-weight="600">Full-Stack &amp; Applied AI Engineer</text>
-    <text x="36" y="148" fill="#8E8EA3" font-size="13" class="font-body">Engineering clarity from technical entropy. Enterprise RAG, distributed backends &amp; computer vision.</text>
+    <text x="36" y="148" fill="#8E8EA3" font-size="13" class="font-body">Engineering clarity from technical entropy. Local-first systems, enterprise RAG &amp; applied AI.</text>
   </g>
 
   <!-- Bottom Telemetry Chips -->
   <g class="fade-3">
-    <text x="36" y="188" fill="#8E8EA3" font-size="11" class="font-mono">ACADEMICS <tspan fill="#EDEDF2">8.92 SGPA</tspan>  ·  EXPERIENCE <tspan fill="#4FD8C9">2x Vietnam Onsite</tspan>  ·  LEADERSHIP <tspan fill="#F2B968">8 Engineers</tspan>  ·  MENTORED <tspan fill="#EDEDF2">170+</tspan></text>
+    <text x="36" y="188" fill="#8E8EA3" font-size="10.5" class="font-mono">ACADEMICS <tspan fill="#EDEDF2">8.80 CGPA</tspan>  ·  EXP <tspan fill="#4FD8C9">2x Vietnam Onsite</tspan>  ·  TEAM <tspan fill="#F2B968">8 Engineers Led</tspan>  ·  <tspan fill="#EDEDF2">170+ Mentored</tspan></text>
   </g>
 
   

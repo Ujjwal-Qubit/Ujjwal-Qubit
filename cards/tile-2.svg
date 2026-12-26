@@ -129,28 +129,28 @@
 
   <!-- Top Indicator & Badge -->
   <circle cx="28" cy="28" r="4" fill="#4FD8C9" class="live-dot"/>
-  <text x="40" y="32" fill="#4FD8C9" font-size="10.5" class="font-mono" letter-spacing="1.5">ISRO / SIH 2026</text>
+  <text x="40" y="32" fill="#4FD8C9" font-size="10.5" class="font-mono" letter-spacing="1.5">ENTERPRISE RAG</text>
 
-  <rect x="294" y="17" width="102" height="22" rx="6" fill="#101018" stroke="#1E1E2E" stroke-width="1"/>
-  <text x="345" y="32" fill="#4FD8C9" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">461.8 FPS · SIL</text>
+  <rect x="290" y="17" width="106" height="22" rx="6" fill="#101018" stroke="#1E1E2E" stroke-width="1"/>
+  <text x="343.0" y="32" fill="#4FD8C9" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">86.0% Recall</text>
 
   <!-- Title -->
   <g class="fade-1">
-    <text x="24" y="74" fill="#EDEDF2" font-size="18" class="font-display">SANKET Optical Tracking</text>
+    <text x="24" y="74" fill="#EDEDF2" font-size="18" class="font-display">DocNexus Workstation</text>
   </g>
 
   <!-- Description with explicit tspan lines -->
   <g class="fade-2">
     <text x="24" y="104" fill="#8E8EA3" font-size="11.5" class="font-body">
-      <tspan x="24" dy="0">Air-gapped Software-in-the-Loop tracking</tspan>
-      <tspan x="24" dy="17">workstation for deep-space laser communications</tspan>
-      <tspan x="24" dy="17">with zero leakage across 492 verified tests.</tspan>
+      <tspan x="24" dy="0">Dual-engine RAG with verifiable inline</tspan>
+      <tspan x="24" dy="17">citations, 4-tier RBAC &amp; knowledge graphs</tspan>
+      <tspan x="24" dy="17">on 5,183 BEIR benchmark documents.</tspan>
     </text>
   </g>
 
   <!-- Stack Footer -->
   <g class="fade-3">
     <rect x="20" y="170" width="380" height="24" rx="4" fill="#07070D" opacity="0.6"/>
-    <text x="28" y="186" fill="#8E8EA3" font-size="10" class="font-mono">STACK: <tspan fill="#4FD8C9">OpenCV · Python · PySide6 · Three.js</tspan></text>
+    <text x="28" y="186" fill="#8E8EA3" font-size="10" class="font-mono">STACK: <tspan fill="#4FD8C9">FastAPI · Llama 3.3 · Ollama · MinIO</tspan></text>
   </g>
 </svg>

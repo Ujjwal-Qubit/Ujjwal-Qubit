@@ -134,17 +134,17 @@
   <g class="fade-0">
     <circle cx="44" cy="32" r="4" fill="#4FD8C9" class="live-dot"/>
     <text x="56" y="37" fill="#EDEDF2" font-size="19" class="font-display">SANKET</text>
-    <text x="175" y="36" fill="#8E8EA3" font-size="12" class="font-mono">(Ujjwal-Qubit / Run_Time_Terror)</text>
+    <text x="141" y="36" fill="#8E8EA3" font-size="11.5" class="font-mono">(Ujjwal-Qubit / Run_Time_Terror)</text>
     
     <!-- Right Badge -->
-    <rect x="554" y="19" width="290" height="24" rx="6" fill="#101018" stroke="#1E1E2E" stroke-width="1"/>
-    <text x="699" y="35" fill="#4FD8C9" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">ISRO / SIH 2026 (Problem Statement 26169)</text>
+    <rect x="548" y="19" width="296" height="24" rx="6" fill="#101018" stroke="#1E1E2E" stroke-width="1"/>
+    <text x="696.0" y="35" fill="#4FD8C9" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">ISRO / SIH 2026 (Problem Statement 26169)</text>
   </g>
 
   <!-- Description with Absolute Coordinates -->
   <g class="fade-1">
     <text x="36" y="68" fill="#8E8EA3" font-size="13" class="font-body">Air-gapped Software-in-the-Loop simulation &amp; tracking workstation for deep-space laser communications.</text>
-    <text x="36" y="92" fill="#4FD8C9" font-size="11.5" class="font-mono" font-weight="600">KEY TELEMETRY: <tspan fill="#EDEDF2">0.067s Acquisition (+96.5%)  ·  461.8 FPS  ·  492/492 Tests</tspan></text>
+    <text x="36" y="92" fill="#4FD8C9" font-size="11.5" class="font-mono" font-weight="600">KEY TELEMETRY: <tspan fill="#EDEDF2">0.067s Acquisition (+96.5%)  ·  4.82 px Error  ·  461.8 FPS  ·  492/492 Tests</tspan></text>
   </g>
 
   <!-- Stack Pills Footer with Absolute Coordinates -->

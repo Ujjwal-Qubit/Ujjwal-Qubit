@@ -395,12 +395,12 @@ def render_hero_card():
   <!-- Subtitle & Bio -->
   <g class="fade-2">
     <text x="36" y="122" fill="{SIGNAL}" font-size="15" class="font-mono" font-weight="600">Full-Stack &amp; Applied AI Engineer</text>
-    <text x="36" y="148" fill="{MUTE}" font-size="13" class="font-body">Engineering clarity from technical entropy. Enterprise RAG, distributed backends &amp; computer vision.</text>
+    <text x="36" y="148" fill="{MUTE}" font-size="13" class="font-body">Engineering clarity from technical entropy. Local-first systems, enterprise RAG &amp; applied AI.</text>
   </g>
 
   <!-- Bottom Telemetry Chips -->
   <g class="fade-3">
-    <text x="36" y="188" fill="{MUTE}" font-size="11" class="font-mono">ACADEMICS <tspan fill="{INK}">8.92 SGPA</tspan>  ·  EXPERIENCE <tspan fill="{BUILDER}">2x Vietnam Onsite</tspan>  ·  LEADERSHIP <tspan fill="{HUMAN}">8 Engineers</tspan>  ·  MENTORED <tspan fill="{INK}">170+</tspan></text>
+    <text x="36" y="188" fill="{MUTE}" font-size="10.5" class="font-mono">ACADEMICS <tspan fill="{INK}">8.80 CGPA</tspan>  ·  EXP <tspan fill="{BUILDER}">2x Vietnam Onsite</tspan>  ·  TEAM <tspan fill="{HUMAN}">8 Engineers Led</tspan>  ·  <tspan fill="{INK}">170+ Mentored</tspan></text>
   </g>
 
   {portrait_svg}
@@ -418,6 +418,18 @@ def render_tile_card(tile_index):
         {
             "num": "01",
             "accent": SIGNAL,
+            "badge": "LOCAL-FIRST OS",
+            "stat": "8 Workspaces",
+            "title": "Project Pluto",
+            "line1": "Desktop execution cockpit with orbital focus,",
+            "line2": "Dynamic Island voice capture &amp; offline ONNX",
+            "line3": "sidecar — 363 DSA problems, 121 Vitest specs.",
+            "stack": "Electron 33 · React 18 · SQLite · ONNX",
+            "delay": 0.35
+        },
+        {
+            "num": "02",
+            "accent": BUILDER,
             "badge": "ENTERPRISE RAG",
             "stat": "86.0% Recall",
             "title": "DocNexus Workstation",
@@ -425,18 +437,6 @@ def render_tile_card(tile_index):
             "line2": "citations, 4-tier RBAC &amp; knowledge graphs",
             "line3": "on 5,183 BEIR benchmark documents.",
             "stack": "FastAPI · Llama 3.3 · Ollama · MinIO",
-            "delay": 0.35
-        },
-        {
-            "num": "02",
-            "accent": BUILDER,
-            "badge": "ISRO / SIH 2026",
-            "stat": "461.8 FPS · SIL",
-            "title": "SANKET Optical Tracking",
-            "line1": "Air-gapped Software-in-the-Loop tracking",
-            "line2": "workstation for deep-space laser communications",
-            "line3": "with zero leakage across 492 verified tests.",
-            "stack": "OpenCV · Python · PySide6 · Three.js",
             "delay": 0.50
         },
         {
@@ -445,16 +445,18 @@ def render_tile_card(tile_index):
             "badge": "LEADERSHIP &amp; SYSTEMS",
             "stat": "8 Engineers Led",
             "title": "EDC Institutional Infra",
-            "line1": "Technical Lead owning live event registration",
-            "line2": "&amp; real-time bidding auction portals.",
-            "line3": "170+ mentored across DSA and algorithms.",
-            "stack": "Node.js · PostgreSQL · Prisma · System Design",
+            "line1": "Technical Lead owning event portal &amp; live",
+            "line2": "auction engine (600+ students, 250+ teams).",
+            "line3": "172 bootcamp registrations via CPC.",
+            "stack": "Node.js · PostgreSQL · Prisma · WebSockets",
             "delay": 0.65
         }
     ]
 
     c = configs[tile_index]
     delay_offset = c["delay"]
+    stat_w = max(106, int(len(c["stat"]) * 6.8 + 20))
+    stat_x = width - 24 - stat_w
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}">
   {get_base_css(delay_offset)}
@@ -473,8 +475,8 @@ def render_tile_card(tile_index):
   <circle cx="28" cy="28" r="4" fill="{c['accent']}" class="live-dot"/>
   <text x="40" y="32" fill="{c['accent']}" font-size="10.5" class="font-mono" letter-spacing="1.5">{c['badge']}</text>
 
-  <rect x="{width - 126}" y="17" width="102" height="22" rx="6" fill="{DEPTH}" stroke="{BORDER}" stroke-width="1"/>
-  <text x="{width - 75}" y="32" fill="{c['accent']}" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">{html.escape(c['stat'])}</text>
+  <rect x="{stat_x}" y="17" width="{stat_w}" height="22" rx="6" fill="{DEPTH}" stroke="{BORDER}" stroke-width="1"/>
+  <text x="{stat_x + stat_w / 2:.1f}" y="32" fill="{c['accent']}" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">{html.escape(c['stat'])}</text>
 
   <!-- Title -->
   <g class="fade-1">
@@ -624,15 +626,25 @@ def render_repo_card(repo_id):
     height = 150
 
     repos = {
+        "project-pluto": {
+            "title": "Project Pluto",
+            "full_name": "Ujjwal-Qubit / Project-Pluto",
+            "accent": BUILDER,
+            "badge": "Flagship Build · Local-First Desktop OS",
+            "desc": "Local-first desktop execution cockpit with orbital focus, Dynamic Island voice capture, and zero-cloud privacy.",
+            "metrics": "8 Workspaces  ·  363 DSA Problems  ·  121 Vitest Specs  ·  ONNX Voice",
+            "stack": ["Electron 33", "React 18", "TypeScript", "SQLite", "Zustand", "ONNX Runtime"],
+            "delay": 1.05
+        },
         "docnexus": {
             "title": "DocNexus",
             "full_name": "Ujjwal-Qubit / DocNexus",
             "accent": SIGNAL,
             "badge": "Enterprise Client Delivery · SciFact Verified",
             "desc": "Enterprise RAG & knowledge graph system with zero-hallucination citations, 4-tier RBAC, and hybrid search fusion.",
-            "metrics": "86.0% Recall@10  ·  0.6893 MRR@10  ·  100% Relevance",
+            "metrics": "86.0% Recall@10  ·  0.6893 MRR@10  ·  100% Relevance  ·  88.4% Faithfulness",
             "stack": ["FastAPI", "React 19", "Llama 3.3 70B", "Ollama", "MinIO", "Podman"],
-            "delay": 1.1
+            "delay": 1.15
         },
         "sanket": {
             "title": "SANKET",
@@ -640,7 +652,7 @@ def render_repo_card(repo_id):
             "accent": BUILDER,
             "badge": "ISRO / SIH 2026 (Problem Statement 26169)",
             "desc": "Air-gapped Software-in-the-Loop simulation & tracking workstation for deep-space laser communications.",
-            "metrics": "0.067s Acquisition (+96.5%)  ·  461.8 FPS  ·  492/492 Tests",
+            "metrics": "0.067s Acquisition (+96.5%)  ·  4.82 px Error  ·  461.8 FPS  ·  492/492 Tests",
             "stack": ["Python 3.11", "OpenCV", "Three.js", "PySide6", "QtWebEngine"],
             "delay": 1.25
         },
@@ -649,14 +661,24 @@ def render_repo_card(repo_id):
             "full_name": "Ujjwal-Qubit / AuraDesign.AI",
             "accent": HUMAN,
             "badge": "Top 10 / 255 Teams · HackData 2026",
-            "desc": "Sees what your users actually see — full-page DOM scraping, 20x20 Gaussian thermal diffusion heatmaps, and 1-click code fixes.",
+            "desc": "Sees what your users actually see — full-page DOM scraping, 20x20 Gaussian heatmaps, and 1-click code fixes.",
             "metrics": "5 UX Laws Audited  ·  Gaussian Heatmaps  ·  Dual-LLM Pipeline",
             "stack": ["React 18", "Node.js", "Express", "Puppeteer", "Pinecone", "Groq Llama 4"],
-            "delay": 1.4
+            "delay": 1.35
+        },
+        "coner-ai": {
+            "title": "ConerAI",
+            "full_name": "Ujjwal-Qubit / ConerAI",
+            "accent": BUILDER,
+            "badge": "VibeCon 2026, IIT Delhi · 40h Build",
+            "desc": "One script line turns any site into a voice-enabled, multilingual acquisition agent with RAG and built-in lead CRM.",
+            "metrics": "40 FastAPI Routes  ·  ~46 KB Embed Widget  ·  12 Languages",
+            "stack": ["React 19", "FastAPI", "Python", "MongoDB", "SSE", "Web Speech API"],
+            "delay": 1.45
         },
         "edith": {
             "title": "E.D.I.T.H.",
-            "full_name": "Ujjwal-Qubit / E.D.I.T.H.---Education-Dynamic-Intelligent-Task-Handler",
+            "full_name": "Ujjwal-Qubit / E.D.I.T.H.",
             "accent": SIGNAL,
             "badge": "All-in-One Study Workspace · Live",
             "desc": "Education Dynamic Intelligent Task Handler — chats with your notes, reads scanned handwritten OCR, tasks and timers.",
@@ -668,6 +690,10 @@ def render_repo_card(repo_id):
 
     r = repos[repo_id]
     delay_offset = r["delay"]
+    badge_w = max(230, min(310, int(len(r["badge"]) * 6.5 + 30)))
+    badge_x = width - 36 - badge_w
+    title_x = 56
+    repo_label_x = title_x + int(len(r["title"]) * 11.2) + 18
 
     pills_svg = []
     px = 36
@@ -700,12 +726,12 @@ def render_repo_card(repo_id):
   <!-- Header with Absolute Coordinates -->
   <g class="fade-0">
     <circle cx="44" cy="32" r="4" fill="{r['accent']}" class="live-dot"/>
-    <text x="56" y="37" fill="{INK}" font-size="19" class="font-display">{html.escape(r['title'])}</text>
-    <text x="175" y="36" fill="{MUTE}" font-size="12" class="font-mono">({html.escape(r['full_name'])})</text>
+    <text x="{title_x}" y="37" fill="{INK}" font-size="19" class="font-display">{html.escape(r['title'])}</text>
+    <text x="{repo_label_x}" y="36" fill="{MUTE}" font-size="11.5" class="font-mono">({html.escape(r['full_name'])})</text>
     
     <!-- Right Badge -->
-    <rect x="{width - 36 - 290}" y="19" width="290" height="24" rx="6" fill="{DEPTH}" stroke="{BORDER}" stroke-width="1"/>
-    <text x="{width - 36 - 145}" y="35" fill="{r['accent']}" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">{html.escape(r['badge'])}</text>
+    <rect x="{badge_x}" y="19" width="{badge_w}" height="24" rx="6" fill="{DEPTH}" stroke="{BORDER}" stroke-width="1"/>
+    <text x="{badge_x + badge_w / 2:.1f}" y="35" fill="{r['accent']}" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">{html.escape(r['badge'])}</text>
   </g>
 
   <!-- Description with Absolute Coordinates -->
@@ -868,8 +894,8 @@ def main():
         f.write(stats_svg)
     print("  -> Rendered cards/stats.svg")
 
-    # Render Featured Repo Cards
-    repo_keys = ["docnexus", "sanket", "auradesign", "edith"]
+    # Render Featured Repo Cards (in portfolio order)
+    repo_keys = ["project-pluto", "docnexus", "sanket", "auradesign", "coner-ai", "edith"]
     for r_key in repo_keys:
         repo_svg = render_repo_card(r_key)
         filename = f"repo-{r_key}.svg"

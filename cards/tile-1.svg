@@ -129,28 +129,28 @@
 
   <!-- Top Indicator & Badge -->
   <circle cx="28" cy="28" r="4" fill="#8B7CFF" class="live-dot"/>
-  <text x="40" y="32" fill="#8B7CFF" font-size="10.5" class="font-mono" letter-spacing="1.5">ENTERPRISE RAG</text>
+  <text x="40" y="32" fill="#8B7CFF" font-size="10.5" class="font-mono" letter-spacing="1.5">LOCAL-FIRST OS</text>
 
-  <rect x="294" y="17" width="102" height="22" rx="6" fill="#101018" stroke="#1E1E2E" stroke-width="1"/>
-  <text x="345" y="32" fill="#8B7CFF" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">86.0% Recall</text>
+  <rect x="290" y="17" width="106" height="22" rx="6" fill="#101018" stroke="#1E1E2E" stroke-width="1"/>
+  <text x="343.0" y="32" fill="#8B7CFF" font-size="10" class="font-mono" text-anchor="middle" font-weight="600">8 Workspaces</text>
 
   <!-- Title -->
   <g class="fade-1">
-    <text x="24" y="74" fill="#EDEDF2" font-size="18" class="font-display">DocNexus Workstation</text>
+    <text x="24" y="74" fill="#EDEDF2" font-size="18" class="font-display">Project Pluto</text>
   </g>
 
   <!-- Description with explicit tspan lines -->
   <g class="fade-2">
     <text x="24" y="104" fill="#8E8EA3" font-size="11.5" class="font-body">
-      <tspan x="24" dy="0">Dual-engine RAG with verifiable inline</tspan>
-      <tspan x="24" dy="17">citations, 4-tier RBAC &amp; knowledge graphs</tspan>
-      <tspan x="24" dy="17">on 5,183 BEIR benchmark documents.</tspan>
+      <tspan x="24" dy="0">Desktop execution cockpit with orbital focus,</tspan>
+      <tspan x="24" dy="17">Dynamic Island voice capture &amp; offline ONNX</tspan>
+      <tspan x="24" dy="17">sidecar — 363 DSA problems, 121 Vitest specs.</tspan>
     </text>
   </g>
 
   <!-- Stack Footer -->
   <g class="fade-3">
     <rect x="20" y="170" width="380" height="24" rx="4" fill="#07070D" opacity="0.6"/>
-    <text x="28" y="186" fill="#8E8EA3" font-size="10" class="font-mono">STACK: <tspan fill="#8B7CFF">FastAPI · Llama 3.3 · Ollama · MinIO</tspan></text>
+    <text x="28" y="186" fill="#8E8EA3" font-size="10" class="font-mono">STACK: <tspan fill="#8B7CFF">Electron 33 · React 18 · SQLite · ONNX</tspan></text>
   </g>
 </svg>
