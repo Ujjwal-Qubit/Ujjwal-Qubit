@@ -196,10 +196,10 @@ def get_base_css(delay_offset=0.0):
         }}
       }}
 
-      /* Blinking status dot */
+      /* Blinking status dot (opacity-only so coordinates never shift) */
       @keyframes livePulse {{
-        0%, 100% {{ opacity: 1; transform: scale(1); }}
-        50% {{ opacity: 0.35; transform: scale(0.85); }}
+        0%, 100% {{ opacity: 1; }}
+        50% {{ opacity: 0.25; }}
       }}
 
       /* Bar growth */
@@ -240,8 +240,6 @@ def get_base_css(delay_offset=0.0):
       }}
 
       .live-dot {{
-        transform-box: fill-box;
-        transform-origin: center;
         animation: livePulse 2.2s ease-in-out infinite;
       }}
 
