@@ -240,6 +240,7 @@ def get_base_css(delay_offset=0.0):
       }}
 
       .live-dot {{
+        transform-box: fill-box;
         transform-origin: center;
         animation: livePulse 2.2s ease-in-out infinite;
       }}

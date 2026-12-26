@@ -102,6 +102,7 @@
       }
 
       .live-dot {
+        transform-box: fill-box;
         transform-origin: center;
         animation: livePulse 2.2s ease-in-out infinite;
       }
